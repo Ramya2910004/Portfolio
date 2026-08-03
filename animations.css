@@ -1,0 +1,233 @@
+/* ===============================
+   FADE IN ANIMATION
+================================ */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ===============================
+   SLIDE FROM LEFT
+================================ */
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ===============================
+   SLIDE FROM RIGHT
+================================ */
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ===============================
+   SLIDE FROM BOTTOM
+================================ */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(80px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===============================
+   FLOATING EFFECT
+================================ */
+
+@keyframes floating {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+/* ===============================
+   GLOW EFFECT
+================================ */
+
+@keyframes glow {
+
+    0% {
+        box-shadow: 0 0 10px rgba(79,140,255,.2);
+    }
+
+    50% {
+        box-shadow: 0 0 35px rgba(79,140,255,.45);
+    }
+
+    100% {
+        box-shadow: 0 0 10px rgba(79,140,255,.2);
+    }
+
+}
+
+/* ===============================
+   BUTTON PULSE
+================================ */
+
+@keyframes pulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.04);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+/* ===============================
+   ROTATE
+================================ */
+
+@keyframes rotateSlow {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+/* ===============================
+   HERO ANIMATIONS
+================================ */
+
+.hero-left {
+    animation: slideLeft 1s ease;
+}
+
+.hero-right {
+    animation: slideRight 1s ease;
+}
+
+/* ===============================
+   FLOATING GLOW CIRCLES
+================================ */
+
+.blur-circle {
+    animation: floating 8s ease-in-out infinite;
+}
+
+.blur-circle.two {
+    animation-delay: 2s;
+}
+
+/* ===============================
+   BUTTON HOVER
+================================ */
+
+.btn {
+    transition: .35s;
+}
+
+.btn:hover {
+    animation: pulse .5s;
+}
+
+/* ===============================
+   GLASS CARD
+================================ */
+
+.glass-card {
+    transition: .4s;
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+    animation: glow 2s infinite;
+}
+
+/* ===============================
+   SKILL CARDS
+================================ */
+
+.skill-card,
+.project-card,
+.fact-card,
+.certificate-card,
+.blog-card,
+.timeline-card,
+.education-card {
+    transition: .35s ease;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.fact-card:hover,
+.certificate-card:hover,
+.blog-card:hover,
+.timeline-card:hover,
+.education-card:hover {
+    transform: translateY(-8px);
+}
+
+/* ===============================
+   SOCIAL ICONS
+================================ */
+
+.social-links a,
+.footer-social a {
+    transition: .35s;
+}
+
+.social-links a:hover,
+.footer-social a:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* ===============================
+   SECTION REVEAL
+================================ */
+
+.hidden {
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all .8s ease;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
